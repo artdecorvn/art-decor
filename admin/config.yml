@@ -9,23 +9,26 @@ public_folder: "/images"
 collections:
   - name: "projects"
     label: "Dự án"
-    file: "data/projects.json"
-    format: "json"
-    fields:
-      - label: "Danh sách dự án"
-        name: "projects"
-        widget: "list"
-        label_singular: "dự án"
+    files:
+      - name: "projects"
+        label: "Danh sách dự án"
+        file: "data/projects.json"
+        format: "json"
         fields:
-          - { label: "Tên dự án", name: "title", widget: "string" }
-          - label: "Loại"
-            name: "category"
-            widget: "select"
-            options:
-              - { label: "Kiến trúc", value: "architecture" }
-              - { label: "Nội thất", value: "interior" }
-              - { label: "Bố cục", value: "layout" }
-          - { label: "Năm", name: "year", widget: "string" }
-          - { label: "Diện tích (m²)", name: "area", widget: "string" }
-          - { label: "Mô tả ngắn", name: "description", widget: "text" }
-          - { label: "Ảnh dự án", name: "image", widget: "image", required: false }
+          - label: "Dự án"
+            name: "projects"
+            widget: "list"
+            label_singular: "dự án"
+            fields:
+              - { label: "Tên dự án", name: "title", widget: "string" }
+              - label: "Loại"
+                name: "category"
+                widget: "select"
+                options:
+                  - { label: "Kiến trúc", value: "architecture" }
+                  - { label: "Nội thất", value: "interior" }
+                  - { label: "Bố cục", value: "layout" }
+              - { label: "Năm", name: "year", widget: "string" }
+              - { label: "Diện tích (m²)", name: "area", widget: "string" }
+              - { label: "Mô tả ngắn", name: "description", widget: "text" }
+              - { label: "Ảnh dự án", name: "image", widget: "image", required: false }
