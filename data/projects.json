@@ -1,0 +1,52 @@
+{
+  "projects": [
+    {
+      "title": "Nhà phố Hòa Bình",
+      "category": "architecture",
+      "year": "2025",
+      "area": "180",
+      "description": "Nhà phố 4 tầng với giếng trời trung tâm, đón sáng tự nhiên và thông gió cho cả ba tầng.",
+      "image": ""
+    },
+    {
+      "title": "Căn hộ Thảo Điền",
+      "category": "interior",
+      "year": "2024",
+      "area": "95",
+      "description": "Căn hộ hai phòng ngủ phong cách tối giản ấm, dùng gỗ sồi và vật liệu tự nhiên.",
+      "image": ""
+    },
+    {
+      "title": "Văn phòng Lumen",
+      "category": "layout",
+      "year": "2025",
+      "area": "420",
+      "description": "Tái bố cục văn phòng mở, tách khu làm việc tập trung và khu hợp tác cho 40 nhân sự.",
+      "image": ""
+    },
+    {
+      "title": "Biệt thự Đà Lạt",
+      "category": "architecture",
+      "year": "2023",
+      "area": "300",
+      "description": "Biệt thự nghỉ dưỡng hòa vào đồi thông, mái dốc theo địa hình, hiên rộng hướng về thung lũng.",
+      "image": ""
+    },
+    {
+      "title": "Nhà hàng Mộc",
+      "category": "interior",
+      "year": "2024",
+      "area": "150",
+      "description": "Không gian gỗ tự nhiên và ánh sáng vàng, bố trí bàn theo nhịp để giữ riêng tư cho từng nhóm khách.",
+      "image": ""
+    },
+    {
+      "title": "Shophouse Quận 7",
+      "category": "layout",
+      "year": "2022",
+      "area": "240",
+      "description": "Tách showroom ở tầng trệt, khu ở và kho ở các tầng trên, với lối đi riêng cho từng khu.",
+      "image": ""
+    }
+  ]
+}
