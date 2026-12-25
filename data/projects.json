@@ -1,12 +1,12 @@
 {
   "projects": [
     {
-      "title": "Nhà phố Hòa Bình",
+      "title": "Villa Hòa Bình",
       "category": "architecture",
-      "year": "2025",
-      "area": "180",
-      "description": "Nhà phố 4 tầng với giếng trời trung tâm, đón sáng tự nhiên và thông gió cho cả ba tầng.",
-      "image": ""
+      "year": "2023",
+      "area": "500",
+      "description": "Villa Hòa Bình",
+      "image": "/images/1.jpg"
     },
     {
       "title": "Căn hộ Thảo Điền",
